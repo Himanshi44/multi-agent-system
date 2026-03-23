@@ -79,4 +79,17 @@ pypdf
 streamlit
 python-dotenv
 ```
+## Running the System
+<img width="1910" height="1015" alt="image" src="https://github.com/user-attachments/assets/9df57e65-6969-4544-abbb-1ffcf67a0981" />
+
+<img width="1785" height="901" alt="Screenshot 2026-03-23 173539" src="https://github.com/user-attachments/assets/59adfc9f-6b9b-47bb-92c7-eeb48a740917" />
+
+## Streamlit Chatbot Interface
+<img width="1860" height="978" alt="Screenshot 2026-03-23 173724" src="https://github.com/user-attachments/assets/ba4acd31-c425-4743-b6de-df7624404be7" />
+
+## Chatbot Response Example
+<img width="1811" height="986" alt="Screenshot 2026-03-23 173806" src="https://github.com/user-attachments/assets/d832cd02-4469-4fac-af9d-8b75f6350136" />
+
+
+
 
