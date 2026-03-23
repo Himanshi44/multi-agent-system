@@ -84,6 +84,9 @@ python-dotenv
 
 <img width="1785" height="901" alt="Screenshot 2026-03-23 173539" src="https://github.com/user-attachments/assets/59adfc9f-6b9b-47bb-92c7-eeb48a740917" />
 
+<img width="1918" height="1020" alt="Screenshot 2026-03-23 173431" src="https://github.com/user-attachments/assets/bd1d85e3-ff4f-454d-aa5b-44b034c239f1" />
+
+
 ## Streamlit Chatbot Interface
 <img width="1860" height="978" alt="Screenshot 2026-03-23 173724" src="https://github.com/user-attachments/assets/ba4acd31-c425-4743-b6de-df7624404be7" />
 
