@@ -79,28 +79,6 @@ pypdf
 streamlit
 python-dotenv
 ```
-## Project Structure
-
-research_intel_bot/
-│
-├── agents/
-│ ├── chatbot.py
-│ ├── gatherer.py
-│ ├── pdf_ingestor.py
-│ ├── rag_agent.py
-│ ├── updater.py
-│
-├── vectorstore/
-│ └── chroma_store.py
-│
-├── graph/
-│ └── workflow.py
-│
-├── chroma_db/
-├── app.py
-├── main.py
-├── config.py
-└── README.md
 
 ## Running the System
 <img width="1910" height="1015" alt="image" src="https://github.com/user-attachments/assets/9df57e65-6969-4544-abbb-1ffcf67a0981" />
