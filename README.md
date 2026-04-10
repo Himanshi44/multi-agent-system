@@ -12,6 +12,56 @@ A multi-agent AI chatbot system built with **LangChain** and **LangGraph** that 
 - Answers user questions using RAG (Retrieval-Augmented Generation)
 - Runs as a browser-based chat interface powered by Streamlit
 
+# 🤖 The 4 Agents
+
+## Data Gatherer
+File: agents/gatherer.py
+This agent is responsible for collecting real-time data by scraping textual content from news websites and other online sources.
+
+## PDF Ingestor
+
+File: agents/pdf_ingestor.py
+This module processes PDF documents by reading them page by page and extracting relevant text for further use.
+
+## Trend Updater
+
+File: agents/updater.py
+This agent handles data preprocessing by splitting content into chunks, generating embeddings, and storing them in ChromaDB for efficient retrieval.
+
+## RAG Chatbot
+
+File: agents/rag_agent.py
+This component retrieves relevant context from the database and generates accurate responses using a Retrieval-Augmented Generation (RAG) approach.
+
+# 📁 Project Structure
+
+multi-agent-system/
+│
+├── agents/
+│   ├── __init__.py
+│   ├── gatherer.py          # Agent 1 — scrapes live news
+│   ├── pdf_ingestor.py      # Agent 2 — reads PDF documents
+│   ├── updater.py           # Agent 3 — stores to ChromaDB
+│   └── rag_agent.py         # Agent 4 — retrieves and answers
+│
+├── graph/
+│   ├── __init__.py
+│   └── workflow.py          # LangGraph state machine
+│
+├── vectorstore/
+│   ├── __init__.py
+│   └── chroma_store.py      # ChromaDB + embeddings setup
+│
+├── data/
+│   └── pdfs/                # Drop your PDF files here
+│
+├── app.py                   # Streamlit browser UI
+├── main.py                  # Terminal entry point
+├── config.py                # URLs, model settings
+├── requirements.txt         # All Python dependencies
+├── .gitignore               # Excludes .env, venv, chroma_db
+└── .env                     # Your API keys (never upload this)
+
 ## ⚡ Quick Start
 
 ### 1. Clone the repository
