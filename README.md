@@ -14,21 +14,21 @@ A multi-agent AI chatbot system built with **LangChain** and **LangGraph** that 
 
 ## 🤖 The 4 Agents
 
-## Data Gatherer
+### Data Gatherer
 File: agents/gatherer.py
 This agent is responsible for collecting real-time data by scraping textual content from news websites and other online sources.
 
-## PDF Ingestor
+### PDF Ingestor
 
 File: agents/pdf_ingestor.py
 This module processes PDF documents by reading them page by page and extracting relevant text for further use.
 
-## Trend Updater
+### Trend Updater
 
 File: agents/updater.py
 This agent handles data preprocessing by splitting content into chunks, generating embeddings, and storing them in ChromaDB for efficient retrieval.
 
-## RAG Chatbot
+### RAG Chatbot
 
 File: agents/rag_agent.py
 This component retrieves relevant context from the database and generates accurate responses using a Retrieval-Augmented Generation (RAG) approach.
