@@ -12,7 +12,7 @@ A multi-agent AI chatbot system built with **LangChain** and **LangGraph** that 
 - Answers user questions using RAG (Retrieval-Augmented Generation)
 - Runs as a browser-based chat interface powered by Streamlit
 
-# 🤖 The 4 Agents
+## 🤖 The 4 Agents
 
 ## Data Gatherer
 File: agents/gatherer.py
@@ -61,6 +61,7 @@ multi-agent-system/
 ├── requirements.txt         # All Python dependencies
 ├── .gitignore               # Excludes .env, venv, chroma_db
 └── .env                     # Your API keys (never upload this)
+
 
 ## ⚡ Quick Start
 
